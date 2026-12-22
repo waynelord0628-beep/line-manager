@@ -1,0 +1,17 @@
+{
+  "name": "line-manager",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs && node test_activity.mjs && node test_history.mjs && node test_announce.mjs && node test_personal.mjs"
+  },
+  "dependencies": {
+    "@evex-dev/linejs": "3.6.14",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "version": "1.0.0"
+}

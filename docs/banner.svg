@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180">
+<rect width="960" height="180" rx="22" fill="#fff3ec"/>
+<circle cx="93" cy="91" r="43" fill="#ff6645"/>
+<ellipse cx="93" cy="91" rx="70" ry="16" transform="rotate(-33 93 91)" fill="none" stroke="#991f48" stroke-width="5"/>
+<g font-family="Microsoft JhengHei,sans-serif" fill="#46142b"><text x="200" y="86" font-weight="bold" font-size="42">LINE 管理後台</text>
+<text x="202" y="130" font-size="21" letter-spacing="3">WINDOWS   /   x64     ·     v1.0.0</text></g></svg>
