@@ -1,6 +1,6 @@
 ![LINE 管理後台](docs/banner.svg)
 
-[下載 Windows 版](https://github.com/waynelord0628-beep/line-manager/releases/latest/download/LINE-Manager.exe)　·　[圖解使用手冊](docs/Guide.pdf)　·　[發行檔與校驗碼](https://github.com/waynelord0628-beep/line-manager/releases/latest)
+[下載 Windows 版](https://github.com/waynelord0628-beep/line-manager/releases/latest/download/LINE-Manager.exe)　·　[線上閱讀手冊](docs/Guide.md)　·　[下載 PDF](https://github.com/waynelord0628-beep/line-manager/releases/download/v1.0.0/LINE-Manager-Guide.pdf)　·　[發行檔與校驗碼](https://github.com/waynelord0628-beep/line-manager/releases/latest)
 
 ## 第一次開啟
 
